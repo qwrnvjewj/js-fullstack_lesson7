@@ -1,0 +1,244 @@
+:root {
+  --box-size: 200px;
+  --box-margin: calc(var(--box-size) * 0.1);
+  --box-border: calc(var(--box-size) * 0.03);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 10px;
+}
+
+.wrap {
+  background-color: gray;
+  height: calc(var(--box-size) + var(--box-border) * 2);
+  float: left;
+  margin: var(--box-margin);
+  position: relative;
+  border: var(--box-border) solid black;
+}
+
+.wrap--sm {
+  width: calc(var(--box-size) + var(--box-border) * 2);
+}
+
+.wrap--lr {
+  width: calc(var(--box-size) * 2 + var(--box-border) * 2);
+}
+
+.box {
+  position: absolute;
+  width: 50%;
+  height: 50%;
+  font-size: 40px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box--1 {
+  background-color: tomato;
+  top: 0;
+  left: 0;
+}
+
+.box--2 {
+  background-color: yellow;
+  top: 0;
+  left: 50%;
+}
+
+.box--3 {
+  background-color: teal;
+  top: 50%;
+  left: 0;
+}
+
+.box--4 {
+  background-color: #3498db;
+  top: 50%;
+  left: 50%;
+}
+
+.box--lr {
+  width: 25%;
+}
+
+.box--5 {
+  background-color: red;
+  width: auto;
+  height: auto;
+  inset: var(--box-margin);
+  z-index: 2;
+}
+
+.box--6 {
+  background-color: blue;
+  bottom: 0;
+  left: 0;
+  translate: -50% 50%;
+  z-index: -1;
+}
+
+.box--7 {
+  background-color: blue;
+  bottom: 0;
+  right: 50%;
+  z-index: 1;
+  translate: 50% 50%;
+}
+
+.box--8 {
+  background-color: blue;
+  bottom: 0;
+  right: 0;
+  z-index: -1;
+  translate: 50% 50%;
+}
+
+.conteiner {
+  clear: both;
+  margin: 30px;
+  overflow: scroll;
+  width: 100px;
+  height: 200px;
+  background-color: aquamarine;
+}
+
+.conteiner-2 {
+  float: right;
+  clear: both;
+  margin: 30px;
+  overflow: visible;
+  width: 100px;
+  height: 200px;
+  background-color: aquamarine;
+}
+
+p {
+  font-size: large;
+}
+
+.div-1 {
+  display: inline;
+  background-color: tomato;
+}
+
+.div-2 {
+  display: inline-block;
+  background-color: navy;
+}
+
+.span-1 {
+  display: inline;
+  background-color: fuchsia;
+}
+
+.span-2 {
+  display: inline-block;
+  background-color: seagreen;
+}
+
+.span-3 {
+  display: block;
+  background-color: skyblue;
+}
+
+div,
+span {
+  border: 1px solid black;
+}
+
+.conteiner-disp {
+  background-color: turquoise;
+  height: 100px;
+  width: 500px;
+}
+
+.content {
+  text-align: center;
+  background-color: violet;
+  box-sizing: content-box;
+}
+
+.float-box {
+  height: 50px;
+  width: 50px;
+  background-color: red;
+  float: left;
+  margin: 5px;
+}
+
+.float-box-1 {
+  margin: 5px;
+  height: 50px;
+  width: 50px;
+  background-color: green;
+  float: right;
+}
+
+.float-box-2 {
+  margin: 5px;
+  height: 50px;
+  width: 50px;
+  background-color: green;
+  clear: both;
+}
+
+.spacer {
+  height: 1200px;
+  background: linear-gradient(#156e2a, #29317a);
+}
+
+.section {
+  border-bottom: 2px dashed #ccc;
+  padding: 40px;
+  position: relative;
+}
+
+.box-pos {
+  padding: 20px;
+  color: white;
+  width: 200px;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.static {
+  position: static;
+  background: gray;
+}
+
+.relative {
+  position: relative;
+  top: 20px;
+  left: 20px;
+  background: teal;
+}
+
+.absolute {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: crimson;
+}
+
+.fixed {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: darkblue;
+  z-index: 1000;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  background: orange;
+  z-index: 999;
+}
